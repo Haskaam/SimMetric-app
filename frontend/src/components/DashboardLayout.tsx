@@ -40,6 +40,7 @@ function DashboardLayout({snapshot}: DashboardLayoutProps) {
             {activeTab === "fuel" && (
                 <FuelTelemetry
                     fuel={snapshot?.player.fuelLevelLiters ?? null}
+                    lapCompleted={snapshot?.player?.lapCompleted ?? null}
                 />
             )}
 
