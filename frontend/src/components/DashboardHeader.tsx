@@ -21,7 +21,14 @@ function DashboardHeader({airTemp, trackTemp, sessionType, timeRemaining}: Dashb
     return (
         <header className="dashboard-header">
             <div className="header-brand">
-                <h1>Pit Wall</h1>
+                <a
+            href="/telemetry"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="telemetry-button"
+            >
+                Open Telemetry
+            </a>
             </div>
 
             <div className="header-stats">

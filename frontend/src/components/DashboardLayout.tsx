@@ -20,6 +20,7 @@ function DashboardLayout({snapshot}: DashboardLayoutProps) {
 
     return (
         <div className="dashboard">
+            
             <DashboardHeader 
                 sessionType={currentSession?.sessionName ?? null}
                 timeRemaining={snapshot?.session.sessionTimeRemainSeconds ?? null}
